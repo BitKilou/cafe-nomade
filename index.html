@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Café Nomade — Café bio de spécialité, torréfié artisanalement en France. Découvrez nos origines d'exception livrées chez vous.">
+<meta property="og:title" content="Café Nomade — Le monde dans votre tasse">
+<meta property="og:description" content="Café bio de spécialité, torréfié artisanalement en France. Livré chez vous.">
+<meta property="og:type" content="website">
+<title>Café Nomade — Le monde dans votre tasse</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================
+   CSS CUSTOM PROPERTIES
+   ========================================= */
+:root {
+  --color-primary: #6B3A2A;
+  --color-cream: #F5EDE0;
+  --color-dark: #3A1F14;
+  --color-surface: #FBF8F3;
+  --color-text: #2C1810;
+  --color-text-muted: #6B5B53;
+  --color-white: #FFFFFF;
+  --color-border: #E0D5C9;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Work Sans', -apple-system, sans-serif;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  --container-max: 1140px;
+  --container-narrow: 800px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 1px 3px rgba(44, 24, 16, 0.06);
+  --shadow-md: 0 4px 16px rgba(44, 24, 16, 0.08);
+  --shadow-lg: 0 8px 32px rgba(44, 24, 16, 0.1);
+}
+
+/* =========================================
+   RESET & BASE
+   ========================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-surface);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-interactive);
+}
+
+a:hover {
+  color: var(--color-dark);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-dark);
+}
+
+/* =========================================
+   UTILITY
+   ========================================= */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-left: var(--space-lg);
+  padding-right: var(--space-lg);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background var(--transition-interactive),
+              color var(--transition-interactive),
+              transform var(--transition-interactive),
+              box-shadow var(--transition-interactive);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: 0.7rem 1.6rem;
+}
+
+.btn-primary:hover {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-white);
+  border: 1.5px solid rgba(255,255,255,0.6);
+  padding: 0.7rem 1.6rem;
+}
+
+.btn-outline:hover {
+  background: var(--color-white);
+  color: var(--color-dark);
+  border-color: var(--color-white);
+}
+
+.btn-cream {
+  background: var(--color-cream);
+  color: var(--color-dark);
+  padding: 0.6rem 1.4rem;
+}
+
+.btn-cream:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  text-align: center;
+  margin-bottom: var(--space-md);
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--color-text-muted);
+  max-width: 520px;
+  margin: 0 auto var(--space-3xl);
+  font-size: 15px;
+}
+
+/* =========================================
+   SCROLL REVEAL
+   ========================================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(251, 248, 243, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease-out),
+              box-shadow 0.3s var(--ease-out);
+}
+
+.nav.scrolled {
+  border-bottom-color: var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  text-decoration: none;
+  color: var(--color-dark);
+}
+
+.nav-brand img {
+  height: 40px;
+  max-height: 50px;
+  width: auto;
+}
+
+.nav-brand span {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-muted);
+  position: relative;
+  transition: color var(--transition-interactive);
+}
+
+.nav-links a:hover {
+  color: var(--color-dark);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--color-primary);
+  transition: width var(--transition-interactive);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-cta {
+  margin-left: var(--space-md);
+}
+
+/* Mobile hamburger */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--color-dark);
+  border-radius: 2px;
+  position: absolute;
+  left: 7px;
+  transition: transform 0.3s var(--ease-out), opacity 0.2s;
+}
+
+.nav-toggle span:nth-child(1) { top: 10px; }
+.nav-toggle span:nth-child(2) { top: 17px; }
+.nav-toggle span:nth-child(3) { top: 24px; }
+
+.nav-toggle.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.nav-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+.hero {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 64px;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('assets/hero.png') center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(58, 31, 20, 0.6) 0%,
+    rgba(58, 31, 20, 0.75) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-3xl) var(--space-lg);
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  color: var(--color-white);
+  margin-bottom: var(--space-lg);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: var(--space-2xl);
+  font-weight: 300;
+  line-height: 1.7;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* =========================================
+   PRODUCTS
+   ========================================= */
+.products {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  background: var(--color-white);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.product-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl) var(--space-xl);
+  text-align: center;
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition-interactive),
+              box-shadow var(--transition-interactive),
+              border-color var(--transition-interactive);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+.product-icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-lg);
+  display: block;
+}
+
+.product-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-dark);
+}
+
+.product-desc {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-lg);
+  line-height: 1.6;
+}
+
+.product-price {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: var(--space-lg);
+}
+
+.product-price small {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+/* =========================================
+   ABOUT (Notre Histoire)
+   ========================================= */
+.about {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  background: var(--color-surface);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.about-image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4/3;
+}
+
+.about-text h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: var(--space-lg);
+  text-align: left;
+}
+
+.about-text p {
+  color: var(--color-text-muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   VALUES
+   ========================================= */
+.values {
+  padding: clamp(4rem, 8vw, 6rem) 0;
+  background: var(--color-cream);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.value-card {
+  text-align: center;
+  padding: var(--space-2xl) var(--space-lg);
+}
+
+.value-icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-lg);
+  display: block;
+}
+
+.value-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-dark);
+}
+
+.value-card p {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* =========================================
+   NEWSLETTER
+   ========================================= */
+.newsletter {
+  padding: clamp(4rem, 8vw, 6rem) 0;
+  background: var(--color-dark);
+  text-align: center;
+}
+
+.newsletter h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  color: var(--color-cream);
+  margin-bottom: var(--space-sm);
+}
+
+.newsletter p {
+  color: rgba(245, 237, 224, 0.7);
+  margin-bottom: var(--space-2xl);
+  font-size: 15px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: var(--space-sm);
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid rgba(245, 237, 224, 0.2);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  font-size: 14px;
+  outline: none;
+  transition: border-color var(--transition-interactive);
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(245, 237, 224, 0.45);
+}
+
+.newsletter-form input:focus {
+  border-color: var(--color-primary);
+}
+
+.newsletter-form .btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.footer {
+  padding: var(--space-2xl) 0;
+  background: var(--color-dark);
+  border-top: 1px solid rgba(245, 237, 224, 0.1);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-cream);
+  text-decoration: none;
+}
+
+.footer-brand img {
+  height: 28px;
+  width: auto;
+  filter: brightness(0) invert(1) opacity(0.8);
+}
+
+.footer-brand span {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.footer-links a {
+  color: rgba(245, 237, 224, 0.5);
+  font-size: 13px;
+  transition: color var(--transition-interactive);
+}
+
+.footer-links a:hover {
+  color: var(--color-cream);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+  padding-top: var(--space-lg);
+  border-top: 1px solid rgba(245, 237, 224, 0.08);
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: rgba(245, 237, 224, 0.4);
+}
+
+.footer-bottom a {
+  font-size: 12px;
+  color: rgba(245, 237, 224, 0.4);
+  transition: color var(--transition-interactive);
+}
+
+.footer-bottom a:hover {
+  color: var(--color-cream);
+}
+
+/* =========================================
+   RESPONSIVE — TABLET
+   ========================================= */
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .about-image {
+    order: -1;
+  }
+
+  .about-text h2 {
+    text-align: center;
+  }
+
+  .about-text p {
+    text-align: center;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+   ========================================= */
+@media (max-width: 640px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: rgba(251, 248, 243, 0.98);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    flex-direction: column;
+    padding: var(--space-xl) var(--space-lg);
+    gap: var(--space-lg);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-cta {
+    margin-left: 0;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .hero {
+    min-height: 75vh;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .value-card {
+    padding: var(--space-lg);
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: var(--space-md);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ==========================================
+     NAVIGATION
+     ========================================== -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="nav-brand">
+      <img src="assets/logo.png" alt="Café Nomade logo" width="40" height="40">
+      <span>Café Nomade</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#cafes">Nos Cafés</a></li>
+      <li><a href="#histoire">Notre Histoire</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-cta"><a href="#cafes" class="btn btn-primary">Commander</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ==========================================
+     HERO
+     ========================================== -->
+<section class="hero" id="hero">
+  <div class="hero-bg" role="img" aria-label="Grains de café artisanaux"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Le monde dans votre tasse</h1>
+    <p>Café bio de spécialité, torréfié artisanalement en France. Livré chez vous.</p>
+    <div class="hero-buttons">
+      <a href="#cafes" class="btn btn-primary" style="padding: 0.85rem 2rem; font-size: 15px;">Découvrir nos cafés</a>
+      <a href="#histoire" class="btn btn-outline" style="padding: 0.85rem 2rem; font-size: 15px;">Notre histoire</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     PRODUCTS (Nos Cafés)
+     ========================================== -->
+<section class="products" id="cafes">
+  <div class="container">
+    <h2 class="section-title reveal">Nos Cafés</h2>
+    <p class="section-subtitle reveal">Trois origines d'exception, sélectionnées et torréfiées avec soin pour révéler le meilleur de chaque terroir.</p>
+
+    <div class="products-grid">
+      <div class="product-card reveal">
+        <span class="product-icon">☕</span>
+        <h3>Éthiopie Yirgacheffe</h3>
+        <p class="product-desc">Fruité, floral, notes d'agrumes</p>
+        <div class="product-price">14,90 € <small>/250g</small></div>
+        <button class="btn btn-cream">Ajouter au panier</button>
+      </div>
+
+      <div class="product-card reveal">
+        <span class="product-icon">☕</span>
+        <h3>Colombie Sierra Nevada</h3>
+        <p class="product-desc">Chocolaté, noisette, corps rond</p>
+        <div class="product-price">13,90 € <small>/250g</small></div>
+        <button class="btn btn-cream">Ajouter au panier</button>
+      </div>
+
+      <div class="product-card reveal">
+        <span class="product-icon">☕</span>
+        <h3>Pérou Cajamarca Bio</h3>
+        <p class="product-desc">Caramel, amande, douceur naturelle</p>
+        <div class="product-price">15,90 € <small>/250g</small></div>
+        <button class="btn btn-cream">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     ABOUT (Notre Histoire)
+     ========================================== -->
+<section class="about" id="histoire">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <img src="assets/lifestyle.png" alt="Préparation artisanale de café" loading="lazy">
+      </div>
+      <div class="about-text reveal">
+        <h2>Notre Histoire</h2>
+        <p>Née d'une passion pour le café et les voyages, Café Nomade sélectionne les meilleurs grains bio aux quatre coins du monde. Chaque origine est torréfiée artisanalement dans notre atelier en France pour révéler des arômes uniques. Notre engagement&nbsp;: un café d'exception, respectueux des producteurs et de l'environnement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     VALUES
+     ========================================== -->
+<section class="values">
+  <div class="container">
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <span class="value-icon">🌱</span>
+        <h3>100% Bio</h3>
+        <p>Certifié agriculture biologique</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">🤝</span>
+        <h3>Commerce équitable</h3>
+        <p>Rémunération juste des producteurs</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">♻️</span>
+        <h3>Éco-responsable</h3>
+        <p>Emballages recyclables et compostables</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     NEWSLETTER
+     ========================================== -->
+<section class="newsletter" id="contact">
+  <div class="container">
+    <h2 class="reveal">Rejoignez la tribu Nomade</h2>
+    <p class="reveal">Recevez nos nouveautés, conseils de préparation et offres exclusives.</p>
+    <form class="newsletter-form reveal" onsubmit="event.preventDefault();">
+      <input type="email" placeholder="Votre adresse e-mail" aria-label="Adresse e-mail" required>
+      <button type="submit" class="btn btn-primary">S'inscrire</button>
+    </form>
+  </div>
+</section>
+
+<!-- ==========================================
+     FOOTER
+     ========================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#" class="footer-brand">
+        <img src="assets/logo.png" alt="Café Nomade" width="28" height="28">
+        <span>Café Nomade</span>
+      </a>
+      <div class="footer-links">
+        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Café Nomade. Tous droits réservés.</p>
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ==========================================
+     JAVASCRIPT
+     ========================================== -->
+<script>
+(function() {
+  'use strict';
+
+  // --- Navigation scroll effect ---
+  const nav = document.getElementById('nav');
+  let lastScroll = 0;
+
+  function onScroll() {
+    const scrollY = window.scrollY;
+    if (scrollY > 20) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
+    lastScroll = scrollY;
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // --- Mobile menu toggle ---
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  navToggle.addEventListener('click', function() {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.classList.toggle('active');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  // Close mobile menu when clicking a link
+  navLinks.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('active');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // --- Scroll-reveal with IntersectionObserver ---
+  const revealElements = document.querySelectorAll('.reveal');
+  
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(function(el) {
+      observer.observe(el);
+    });
+  } else {
+    // Fallback: show everything
+    revealElements.forEach(function(el) {
+      el.classList.add('revealed');
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
